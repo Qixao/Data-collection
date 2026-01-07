@@ -1,2 +1,2 @@
 # Data-collection
-It includes the basic code for TTS emotion dialog training data.
+It includes the basic storage code for TTS emotion dialog training data.
